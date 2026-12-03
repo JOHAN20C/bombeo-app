@@ -163,4 +163,5 @@ def main(page: ft.Page):
         card_est
     )
 
-ft.app(main)
+if __name__ == "__main__":
+    ft.app(target=main)
