@@ -11,7 +11,7 @@ jobs:
       - name: Instalar Flet CLI
         run: pip install "flet[cli]"
       - name: Generar APK
-        run: flet build apk
+        run: flet build apk --yes
       - name: Subir APK
         uses: actions/upload-artifact@v4
         with:
